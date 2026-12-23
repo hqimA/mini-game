@@ -1,0 +1,19 @@
+{
+  "player": {
+    "name": "Iman Haqiem ganteng",
+    "level": 1,
+    "xp": 90,
+    "gold": 102,
+    "hp": 91,
+    "max_hp": 100,
+    "potions": 1,
+    "wins": 2,
+    "losses": 0,
+    "rooms": 5,
+    "inventory": [
+      "Pedang Kayu"
+    ]
+  },
+  "difficulty": "Sulit",
+  "last_saved": "23-12-2026 14:27:46"
+}
